@@ -8,5 +8,10 @@
     "url": "https://www.miluim.idf.il/",
     "label": "מעבר לאתר צה''ל",
     "delayMs": 3000
+  },
+  "paypal": {
+    "url": "https://www.paypal.com/donate/?hosted_button_id=C54XCFUBNBHDW",
+    "label": "מעבר לתרומה ב-PayPal",
+    "delayMs": 0
   }
 }
