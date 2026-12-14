@@ -13,5 +13,10 @@
     "url": "https://www.paypal.com/donate/?hosted_button_id=C54XCFUBNBHDW",
     "label": "מעבר לתרומה ב-PayPal",
     "delayMs": 0
+  },
+  "shlichim": {
+    "url": "https://osimyoter.co.il/wa",
+    "label": "דרושים שליחים",
+    "delayMs": 0
   }
 }
